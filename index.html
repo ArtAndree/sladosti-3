@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SweetDreams | Магазин авторских сладостей</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">Sweet<span class="logo__accent">Dreams</span>.</a>
+            
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#hero" class="nav__link active">Главная</a></li>
+                    <li><a href="#categories" class="nav__link">Каталог</a></li>
+                    <li><a href="#popular" class="nav__link">Популярное</a></li>
+                    <li><a href="#promo" class="nav__link">Акции</a></li>
+                    <li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="user-actions">
+                <button class="icon-btn" aria-label="Поиск"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="icon-btn" aria-label="Избранное"><i class="fa-regular fa-heart"></i></button>
+                <button class="icon-btn cart-btn" aria-label="Корзина">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <span class="cart-count">3</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <span class="badge">вкусно</span>
+                    <h1 class="hero__title">Сладости, которые делают <br> день лучше</h1>
+                    <p class="hero__subtitle">Настоящий бельгийский шоколад, натуральные начинки и любовь кондитеров в каждой конфете.</p>
+                    <div class="hero__buttons">
+                        <a href="#categories" class="btn btn--primary">Перейти в каталог</a>
+                        <a href="#popular" class="btn btn--outline">Смотреть хиты</a>
+                    </div>
+                </div>
+                </div>
+        </section>
+
+        <section class="categories section-padding" id="categories">
+            <div class="container">
+                <h2 class="section-title">Выберите наслаждение</h2>
+                <div class="categories__grid">
+                    <div class="cat-card">
+                        <div class="cat-card__img">
+                            <img src="https://images.unsplash.com/photo-1623755498842-8c14a42b785d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Шоколад">
+                        </div>
+                        <h3 class="cat-card__title">Плитки</h3>
+                    </div>
+                    <div class="cat-card">
+                        <div class="cat-card__img">
+                            <img src="https://images.unsplash.com/photo-1582039327823-3b1f48680d28?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Конфеты">
+                        </div>
+                        <h3 class="cat-card__title">Конфеты</h3>
+                    </div>
+                    <div class="cat-card">
+                        <div class="cat-card__img">
+                            <img src="https://images.unsplash.com/photo-1616031036577-4b779db3a241?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Батончики">
+                        </div>
+                        <h3 class="cat-card__title">Батончики</h3>
+                    </div>
+                    <div class="cat-card">
+                        <div class="cat-card__img">
+                            <img src="https://images.unsplash.com/photo-1549488344-c70503e27989?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Наборы">
+                        </div>
+                        <h3 class="cat-card__title">Подарки</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="products section-padding" id="popular">
+            <div class="container">
+                <h2 class="section-title">Хиты продаж</h2>
+                <div class="products__grid">
+                    <article class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <span class="product-tag">-10%</span>
+                            <img src="https://images.unsplash.com/photo-1548842147-38d587000780?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Трюфельный набор" class="product-card__img">
+                            <button class="quick-view"><i class="fa-regular fa-eye"></i></button>
+                        </div>
+                        <div class="product-card__info">
+                            <div class="product-card__cat">Наборы</div>
+                            <h3 class="product-card__title">Трюфельное ассорти</h3>
+                            <div class="product-card__bottom">
+                                <div class="price-box">
+                                    <span class="price-old">1200 ₽</span>
+                                    <span class="price">1080 ₽</span>
+                                </div>
+                                <button class="btn-icon-cart"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Молочный шоколад" class="product-card__img">
+                        </div>
+                        <div class="product-card__info">
+                            <div class="product-card__cat">Плитки</div>
+                            <h3 class="product-card__title">Молочный с орехами</h3>
+                            <div class="product-card__bottom">
+                                <div class="price-box">
+                                    <span class="price">450 ₽</span>
+                                </div>
+                                <button class="btn-icon-cart"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <span class="product-tag new">New</span>
+                            <img src="https://images.unsplash.com/photo-1575372439369-0260714b1b86?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Макаронс" class="product-card__img">
+                        </div>
+                        <div class="product-card__info">
+                            <div class="product-card__cat">Десерты</div>
+                            <h3 class="product-card__title">Набор Макаронс (6 шт)</h3>
+                            <div class="product-card__bottom">
+                                <div class="price-box">
+                                    <span class="price">690 ₽</span>
+                                </div>
+                                <button class="btn-icon-cart"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                     <article class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1626202157971-b97c1a2f6460?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Карамель" class="product-card__img">
+                        </div>
+                        <div class="product-card__info">
+                            <div class="product-card__cat">Карамель</div>
+                            <h3 class="product-card__title">Соленая карамель</h3>
+                            <div class="product-card__bottom">
+                                <div class="price-box">
+                                    <span class="price">350 ₽</span>
+                                </div>
+                                <button class="btn-icon-cart"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="promo section-padding" id="promo">
+            <div class="container">
+                <div class="promo__inner">
+                    <div class="promo__content">
+                        <h2 class="promo__title">Сладкая пятница!</h2>
+                        <p class="promo__text">Скидка -20% на все подарочные наборы только до конца недели.</p>
+                        <a href="#" class="btn btn--white">Получить скидку</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="benefits section-padding">
+            <div class="container">
+                <div class="benefits__grid">
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                        <h4>Быстрая доставка</h4>
+                        <p>Привезем за 60 минут</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fa-solid fa-leaf"></i></div>
+                        <h4>Натурально</h4>
+                        <p>Без ГМО и химии</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fa-solid fa-star"></i></div>
+                        <h4>Качество</h4>
+                        <p>Лучшие ингредиенты</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fa-solid fa-gift"></i></div>
+                        <h4>Упаковка</h4>
+                        <p>Готово к подарку</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer__container">
+            <div class="footer__col">
+                <a href="#" class="logo logo--white">Sweet<span class="logo__accent">Dreams</span>.</a>
+                <p class="footer__text">Создаем настроение с помощью вкуса с 2010 года.</p>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-vk"></i></a>
+                </div>
+            </div>
+            <div class="footer__col">
+                <h4>Покупателям</h4>
+                <ul>
+                    <li><a href="#">Доставка и оплата</a></li>
+                    <li><a href="#">Обмен и возврат</a></li>
+                    <li><a href="#">Бонусная система</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Компания</h4>
+                <ul>
+                    <li><a href="#">О нас</a></li>
+                    <li><a href="#">Контакты</a></li>
+                    <li><a href="#">Вакансии</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Контакты</h4>
+                <p><i class="fa-solid fa-phone"></i> +7 (999) 123-45-67</p>
+                <p><i class="fa-solid fa-location-dot"></i> г. Москва, ул. Сладкая, 12</p>
+            </div>
+        </div>
+        <div class="footer__bottom container">
+            <p>&copy; 2023 SweetDreams Shop. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
